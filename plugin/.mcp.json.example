@@ -1,0 +1,17 @@
+{
+  "_comment": "模板：真实 .mcp.json 由 scripts/install.ps1 生成，含本机绝对路径，不要提交到仓库。",
+  "mcpServers": {
+    "quota_pet": {
+      "command": "<本机 Python 3 解释器绝对路径>",
+      "args": [
+        "-I",
+        "<CODEX_HOME>/plugins/cache/quota-pet-local/codex-quota-pet/1.2.4/bridge.py"
+      ],
+      "cwd": "<CODEX_HOME>/plugins/cache/quota-pet-local/codex-quota-pet/1.2.4",
+      "env_vars": [
+        "CODEX_HOME"
+      ],
+      "startup_timeout_sec": 15
+    }
+  }
+}

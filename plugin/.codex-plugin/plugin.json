@@ -1,0 +1,15 @@
+{
+  "name": "codex-quota-pet",
+  "version": "1.2.4",
+  "mcpServers": "./.mcp.json",
+  "description": "在本机 Codex 加载时自动启动额度桌宠，点击查看两档剩余额度和重置时间。",
+  "requires_local_executor": true,
+  "hooks": {},
+  "interface": {
+    "displayName": "Codex 额度桌宠",
+    "shortDescription": "随 Codex 自动启动的本地额度桌宠",
+    "longDescription": "本机启动桥接：加载插件时启动桌宠，已运行则跳过。无第三方服务，无聊天记录读取，无额外上传。",
+    "developerName": "Local personal plugin",
+    "category": "Productivity"
+  }
+}
