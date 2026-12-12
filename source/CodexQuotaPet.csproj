@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType><TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF><UseWindowsForms>true</UseWindowsForms><ImplicitUsings>disable</ImplicitUsings><Nullable>enable</Nullable>
+    <AssemblyName>CodexQuotaPet</AssemblyName><Version>1.2.4</Version><NuGetAudit>false</NuGetAudit>
+    <Product>琥珀桌宠</Product>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../vendor/CodexQuotaTitle.Core/CodexQuotaTitle.Core.csproj" />
+    <Resource Include="../assets/character.png" Link="assets/character.png" />
+  </ItemGroup>
+</Project>
+
+
